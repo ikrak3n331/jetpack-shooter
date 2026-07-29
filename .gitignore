@@ -1,0 +1,35 @@
+# Unreal Engine generated / regenerable directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Binary art assets are kept out of git deliberately (see README).
+# The arena map is regenerated from code by Scripts/build_tribes_map.py, and the armour meshes
+# are re-imported from the source FBX set. NOTE: hand edits made to the map in the editor live
+# only in Content/ and are therefore NOT backed up by this repository.
+Content/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Compiled artefacts
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+
+# OS noise
+Thumbs.db
+.DS_Store
